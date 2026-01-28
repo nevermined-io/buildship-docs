@@ -22,7 +22,7 @@
     "clsx": "^2.0.0",
     "fathom-client": "^3.5.0",
     "framer-motion": "^10.0.0",
-    "next": "^13.4.8",
+    "next": "^16.1.6",
     "next-sitemap": "^4.2.3",
     "nextra": "latest",
     "nextra-theme-docs": "latest",
